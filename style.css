@@ -1,0 +1,195 @@
+/*-------------------------------boks 1--------------------------------*/
+.box1 .content {
+  /*Kode som placerer knappen i midten: display, align-items, justify-content*/
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  /*skriv en kode der indsætter billedet green.jpeg som baggrund*/
+  background-image: url(green.jpeg);
+  background-size: cover;
+}
+
+.box1 .content a {
+  /*Styling af boksen:  width, padding, border, text-align, background-color, cursor*/
+  width: 180px;
+  padding: 10px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: rgb(205, 204, 204);
+  text-align: center;
+
+  /*Styling af selve teksten: color, font-family, font-size, text-decoration */
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  text-decoration: white;
+  cursor: cell;
+}
+
+/*-------------------------------boks 2--------------------------------*/
+.box2 .content {
+  /*Her skal du indsætte et billede i baggrunden: (blue.jpeg)*/
+  background-image: url(blue.jpeg);
+  background-size: cover;
+}
+
+.box2 nav ul {
+  /*Kode der placerer menupunkterne horisontalt*/
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  /* Kode der fjerner bulletpoints: list-style */
+  list-style: none;
+  /* Kode der fjerner browserens default margin og padding */
+  margin: 0;
+  padding: 0;
+}
+
+.box2 .content a {
+  /*Styling af boksen: padding, margin, text-align*/
+  margin: 2px;
+  padding: 7px;
+  text-align: center;
+  /*Styling af de hvide kanter: border-left og border-right*/
+  border-left: 1px solid white;
+  border-right: 1px solid white;
+  /*Styling af tekst: color, font-family, text-decoration*/
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+/*-------------------------------boks 3--------------------------------*/
+
+.box3 .content {
+  /*Her skal du indsætte et billede i baggrunden*/
+  background-image: url(pink.jpg);
+  background-size: 150%;
+}
+
+.box3 .content ul {
+  /*Kode som flexer indholdet: display, align-items, justify-content*/
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  /* Kode der fjerner bulletpoints: list-style */
+  list-style: none;
+  /* Kode der fjerner browserens default margin og padding */
+  margin: 0;
+  padding: 0;
+}
+
+.box3 .content li {
+  /* Her skal du give listepunkterne en bredde og en margin: width, margin */
+  width: auto;
+  margin: auto;
+}
+
+.box3 .content a {
+  /* Kode der gør det muligt at give boksene en størrelse (De skal være block-elementer for at kunne angive en width) */
+  display: inline-block;
+  /*Styling af bokse: width, padding, border-radius, text-align*/
+  width: 70px;
+  padding: 5px;
+  border-radius: 10px;
+  text-align: center;
+  /*Styling af link tekst: color, background-color, font-family, font-size, font-weight, text-decoration*/
+  color: pink;
+  background-color: black;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.box3 .content a:hover {
+  /*Styling af hover-tilstanden: background-color, color*/
+  background-color: pink;
+  color: black;
+}
+
+/*-------------------------------boks 4--------------------------------*/
+.box4 .content {
+  /* Giv boksen en baggrundsfarve */
+  background-color: rgb(235, 250, 255);
+}
+
+.box4 .content ul {
+  /*Kode som flexer indholdet: display, align-items, justify-content*/
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  /* Kode der fjerner bulletpoints: list-style */
+  list-style: none;
+  /* Kode der fjerner browserens default margin og padding */
+  margin: 10px;
+  padding: 0;
+}
+
+.box4 .content a {
+  /*Styling af bokse: padding, box-shadow, text-align*/
+  padding: 10px;
+  margin: 3px;
+  box-shadow: 1px 1px 10px black;
+  text-align: center;
+  /*Styling af link: background-color, color, font-family, font-size, text-decoration*/
+  background-color: whitesmoke;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  text-decoration: none;
+}
+
+/*-------------------------------boks 5--------------------------------*/
+
+/*Her kan du lave din egen knap*/
+
+/*-------------------------------boks 6--------------------------------*/
+
+.box6 .content {
+  /*Her skal du indsætte et billede i baggrunden*/
+  background-image: url(himmel.jpeg);
+  background-size: cover;
+}
+
+.box6 .content ul {
+  /*Kode som flexer indholdet: display, align-items, justify-content*/
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  /* Kode der fjerner bulletpoints: list-style */
+  list-style: none;
+  /* Kode der fjerner browserens default margin og padding */
+  margin: 0;
+  padding: 0;
+}
+
+.box6 .content li {
+  /* Her skal du give listepunkterne en bredde og en margin: width, margin */
+  width: auto;
+  margin: auto;
+}
+
+.box6 .content a {
+  /* Kode der gør det muligt at give boksene en størrelse (De skal være block-elementer for at kunne angive en width) */
+  display: inline-block;
+  /*Styling af bokse: width, padding, border-radius, text-align*/
+  width: 70px;
+  padding: 5px;
+  border-radius: 10px;
+  text-align: center;
+  /*Styling af link tekst: color, background-color, font-family, font-size, font-weight, text-decoration*/
+  color: rgb(255, 255, 255);
+  background-color: rgba(84, 198, 255, 0.53);
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.2rem;
+  font-weight: bolder;
+  text-decoration: none;
+}
+
+.box6 .content a:hover {
+  /*Styling af hover-tilstanden: background-color, color*/
+  background-color: rgb(255, 255, 255);
+  color: rgb(84, 198, 255);
+}
